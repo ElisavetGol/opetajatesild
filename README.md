@@ -23,3 +23,11 @@ Interaktiivne õpikeskkonna näidis alustavale lasteaiaõpetajale ja mentorile.
 
 ## Arendamine
 Muuda tekste ja mooduleid `script.js` faili `MODULES` massiivis. Kasutajaliidese värvid asuvad `style.css` alguses `:root` plokis.
+
+## Uus: saavutusmärgid
+
+Menüüs **Minu märgid** saavad Arina ja Katrin teenida eraldi virtuaalseid märke. Arina saab neid õpimoodulite testide, mentori poole pöördumise, paranduste, refleksiooni ja kogemuste jagamise eest. Katrin saab märke tagasisidevoorude, suunavate küsimuste ja kogemuste jagamise eest.
+
+* Mentorile antud kaks või kolm tagasisidevooru loetakse ainult siis, kui Arina saadab muudetud tegevuskava uuesti. Sama teksti korduv salvestamine ei anna uut vooru.
+* Märgid ja tekstid on näidised: andmed salvestuvad ainult sama brauseri localStorage’i, mitte päris kasutajakontole.
+* GitHub Pagesi üleslaadimiseks asenda `index.html`, `style.css`, `script.js` ja `README.md`.
