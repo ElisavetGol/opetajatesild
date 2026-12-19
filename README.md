@@ -59,8 +59,9 @@ Toimiv interaktiivne õpikeskkonna prototüüp, mis demonstreerib alustava laste
 
 ## Projektimeeskond
 
-- Jelizaveta Golubeva – roll ja vastutus täpsustamisel.
-- Kristina – perekonnanimi, roll ja vastutus täpsustamisel.
+- Jelizaveta Golubeva 
+- Kristina Lotogoltseva
+- Roman Kin
 
 ## Projekti etapid
 
